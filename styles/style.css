@@ -1,0 +1,502 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    max-width: 100%;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+header {
+    background-color: #535d6d;
+}
+.navBar {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.navBar img {
+    padding: 40px;
+}
+
+nav button{
+    background: #535d6d;
+    border: none;
+    border-radius: 15px;
+    font-size: 17px;
+    color: #fff;
+    padding: 5px 20px;
+    margin: 10px;
+    cursor: pointer;
+}
+
+.inicio {
+    background: #36383b8f;
+    border: solid 1px #2a2d31;
+}
+
+.contenedorHeader {
+display: flex;
+}
+
+.imgTel {
+    width: 50%;
+    display: flex;
+    justify-content: center ;
+    align-items: end;
+}
+
+.infoHeader {
+    width: 50%;
+    padding: 0 10%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    gap: 20px;
+}
+
+.infoHeader h1 {
+    font-size: 45px;
+    font-weight: 600;
+    color: #fff;
+}
+
+.infoHeader p {
+    font-size: 16px;
+    color: #fff;
+}
+
+.infoHeader span {
+    color: #aeb4b9a6;
+}
+
+.headerBotones {
+    display: flex;
+    align-items: center;
+    padding-top: 40px;
+    gap: 15px;
+}
+
+.headerBotones button {
+    padding:  10px 40px;
+    color: #fff;
+    font-size: 16px;
+    background: #377cca;
+    border-radius: 20px;
+    border: solid 1px #ffffff38;
+    box-shadow: 0 3px 2px #000000a2;
+    cursor: pointer;
+}
+
+.headerBotones a {
+    color: #fff;
+}
+
+.marcas {
+    display: flex;
+    justify-content: space-evenly;
+    background-color: #b3b3b341;
+    padding: 20px 0;
+    box-shadow: 0 2px 2px #00000044;
+}
+
+.descripcion {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    gap: 5%;
+    padding: 100px 0;
+}
+
+.descripcion div {
+    width: 500px;
+}
+
+.descripcion div img {
+    padding-bottom: 10px;
+}
+
+h2 {
+    font-weight: 500;
+    padding-bottom: 10px;
+    color: #535d6d;
+}
+
+.descripcion div p {
+    color: #00000060;
+}
+
+.descripcion div button {
+    padding: 10px 20px;
+    margin-top: 40px;
+    font-size: 16px;
+    background: #377cca;
+    color: #fff;
+    border-radius: 5px;
+    border: solid 1px #ffffff38;    
+    cursor: pointer;
+}
+
+.subtitulos {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding-bottom: 20px;
+}
+
+.subtitulos img {
+    width: 23px;
+    margin-left: 17vh;
+}
+.imgInfo {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 5%;
+}
+
+.imgInfo img {
+    border: solid 5px #ffffff;
+    box-shadow: 1px 2px 2px 2px #00000044;
+    margin-bottom: 100px;
+    width: 260px;
+    height: 230px;
+}
+
+.sectFinal {
+    display: flex;
+    gap: 10%;
+    padding-bottom: 7vh;
+}
+
+.contenedorBlog {
+    width: 50%;
+}
+
+.blog {
+    display: flex;
+    gap: 5%;
+}
+
+.blog img {
+    border: solid 5px #ffffff;
+    box-shadow: 1px 2px 2px 2px #00000044;
+    margin: 0 2vh 4vh 17vh;
+}
+
+.blog h3 {
+    font-weight: 500;
+    color: #535d6d;
+}
+
+.blog p {
+    padding: 3vh 0;
+    color: #00000060;
+}
+
+.blog a {
+    text-decoration: none;
+}
+
+.blog h6 {
+    font-weight: 500;
+    color: #00000050;
+}
+
+.older {
+    padding-left: 17vh;
+    text-decoration: none;
+}
+
+.twitterFeed {
+    width: 50%;
+}
+
+.subtituloTwitter {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    padding-bottom: 20px;
+}
+
+.infoTwitter {
+    display: flex;
+    flex-direction: column;
+}
+
+.infoTwitter div {
+    padding: 0 15vh 5.3vh 0;
+}
+
+.infoTwitter a {
+    text-decoration: none;
+}
+
+.infoTwitter span {
+    color: #535d6d;
+    font-weight: 400;
+}
+
+.infoTwitter p {
+    padding-bottom: 18px;
+    color: #00000060;
+}
+
+.infoTwitter h6 {
+    font-weight: 500;
+    color: #00000050;
+}
+
+footer {
+    display: flex;
+    justify-content: space-between;
+    padding: 2vh 17vh 4vh;
+    border-top: 0.1px solid #2a2d313b;
+    color: #00000060;
+}
+
+@media (max-width: 1279px) {
+    .contenedorHeader {
+        flex-direction: column-reverse;
+        align-items: center;
+    }
+
+    .imgTel img {
+        width: 60vh;
+    }
+
+    .infoHeader {
+        width: 80%;
+        text-align: center;
+    }
+
+    .headerBotones {
+        justify-content: center;
+        padding-bottom: 40px;
+    }
+
+    .sectFinal {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .blog p {
+        padding-right: 20vh;
+    }
+
+    .twitterFeed {
+        width: 100%;
+    }
+
+    .subtituloTwitter {
+        margin-left: 17vh;
+    }
+
+    .infoTwitter div {
+        padding: 0 15vh 5.3vh 17vh;
+    }
+
+    .follow {
+        padding-left: 17vh;
+    }
+}
+
+@media (max-width: 768px) {
+
+    .navBar {
+        flex-direction: column;
+    }
+
+    nav button {
+        font-size: 15px;
+        padding: 8px 15px;
+        margin: 4px 8px 20px;
+    }
+    
+    .navBar img {
+        padding: 20px;
+    }
+    
+    .infoHeader {
+        width: 100%;
+    }
+
+    .infoHeader h1 {
+        font-size: 35px;
+    }
+
+    .headerBotones button {
+        padding: 10px 20px;
+    }
+    .marcas {
+        flex-wrap: wrap;
+        gap: 15px;
+        padding: 30px 0;
+    }
+    
+    .descripcion {
+        flex-direction: column;
+        align-items: center;
+        gap: 40px;
+        padding: 60px 20px;
+    }
+    
+    .descripcion div {
+        width: 70%;
+    }
+    
+    .imgInfo {
+        flex-direction: column;
+        align-items: center;
+        gap: 0px;
+    }
+
+    .imgInfo img {
+        width: 50%;
+        margin-bottom: 30px;
+    }
+
+    .subtitulos img {
+        margin-left: 5vh;
+    }
+    
+    .sectFinal {
+        gap: 50px;
+    }
+
+    .blog img {
+        margin: 15px;
+    }
+
+    .blog p {
+        padding-right: 10px;
+    }
+    
+    .older {
+        padding-left: 3vh;
+    }
+
+    .subtituloTwitter{
+        margin-left: 15px;
+    }
+    
+    .infoTwitter div {
+        padding: 15px ;
+    }
+
+    .follow {
+        padding-left: 15px;
+    }
+    
+    footer {
+        flex-direction: column;
+        gap: 20px;
+        padding: 2vh 5vh 4vh;
+        text-align: center;
+    }
+}
+
+
+
+@media (max-width: 480px) {
+    nav button {
+        font-size: 14px;
+        padding: 6px 12px;
+        margin: 5px;
+    }
+    
+    .navBar img {
+        padding: 15px;
+        max-width: 150px;
+    }
+    
+    .infoHeader {
+        padding: 30px 5%;
+    }
+    
+    .infoHeader h1 {
+        font-size: 28px;
+    }
+    
+    .infoHeader p {
+        font-size: 14px;
+    }
+    
+    .headerBotones {
+        flex-direction: column;
+        gap: 15px;
+        padding-top: 30px;
+    }
+    
+    .headerBotones button {
+        padding: 12px 25px;
+        width: 100%;
+        max-width: 250px;
+    }
+    
+    .marcas {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+    
+    .marcas img {
+        max-width: 120px;
+    }
+    
+    .descripcion {
+        padding: 50px 15px;
+    }
+    
+    .descripcion div {
+        width: 85%;
+    }
+    
+    .descripcion div button {
+        width: 100%;
+        max-width: 200px;
+        margin-top: 30px;
+    }
+    
+    h2 {
+        font-size: 18px;
+    }
+    
+    .subtitulos img {
+        margin-left: 2vh;
+    }
+    
+    .blog {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .blog img {
+        margin: 0 auto 3vh auto;
+        max-width: 90%;
+        height: auto;
+    }
+    
+    .older {
+        padding: 30px 0 0;
+        display: flex;
+        justify-content: center;
+    }
+    
+    .infoTwitter div {
+        padding: 0 2vh 4vh 0;
+        text-align: center;
+    }
+
+    .follow {
+        padding: 30px 0 0;
+        display: flex;
+        justify-content: center;
+    }
+    
+    footer {
+        padding: 2vh 2vh 4vh;
+        font-size: 14px;
+    }
+}
